@@ -23,7 +23,7 @@ sensors of the F(x)tec Pro1-X (SM6115) never appear. The systemd unit and the de
 come with the Pro1-X adaptation, not with this package.
 
 %prep
-%autosetup -n %{name}-%{version}/upstream
+%setup -q -n %{name}-%{version}/upstream
 
 %build
 %meson
